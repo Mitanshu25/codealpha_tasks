@@ -1,0 +1,112 @@
+{
+  "random_strings": {
+    "word_accuracy": 0.715,
+    "char_error_rate": 0.0716,
+    "samples": [
+      [
+        "dddb",
+        "dodb"
+      ],
+      [
+        "eool",
+        "eool"
+      ],
+      [
+        "bunkp",
+        "bunkp"
+      ],
+      [
+        "sjwuhz",
+        "sbwuhz"
+      ],
+      [
+        "fiyb",
+        "fiyb"
+      ],
+      [
+        "shrdy",
+        "shrdy"
+      ],
+      [
+        "lkebg",
+        "lkebg"
+      ],
+      [
+        "dzphul",
+        "dzphul"
+      ],
+      [
+        "bkmomz",
+        "bkmomz"
+      ],
+      [
+        "qej",
+        "qej"
+      ],
+      [
+        "qozh",
+        "aazh"
+      ],
+      [
+        "xmmnj",
+        "xmmnj"
+      ]
+    ],
+    "n": 1200
+  },
+  "real_words": {
+    "word_accuracy": 0.6083,
+    "char_error_rate": 0.0903,
+    "samples": [
+      [
+        "smile",
+        "smile"
+      ],
+      [
+        "train",
+        "traln"
+      ],
+      [
+        "learn",
+        "iearn"
+      ],
+      [
+        "write",
+        "write"
+      ],
+      [
+        "music",
+        "mvsic"
+      ],
+      [
+        "light",
+        "llght"
+      ],
+      [
+        "small",
+        "smali"
+      ],
+      [
+        "great",
+        "great"
+      ],
+      [
+        "happy",
+        "happy"
+      ],
+      [
+        "quick",
+        "auick"
+      ],
+      [
+        "green",
+        "green"
+      ],
+      [
+        "white",
+        "white"
+      ]
+    ],
+    "n": 600
+  }
+}

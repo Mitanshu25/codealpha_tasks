@@ -1,0 +1,37 @@
+{
+  "dataset": "mnist",
+  "epochs": 4,
+  "best_val_acc": 0.9937,
+  "params": 870826,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6413,
+      "val_acc": 0.9847,
+      "lr": 0.002811,
+      "seconds": 30.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.398,
+      "val_acc": 0.9845,
+      "lr": 0.002432,
+      "seconds": 29.9
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3581,
+      "val_acc": 0.9937,
+      "lr": 0.000846,
+      "seconds": 29.7
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3409,
+      "val_acc": 0.9935,
+      "lr": 0.0,
+      "seconds": 30.0
+    }
+  ],
+  "checkpoint": "artifacts/cnn_mnist.pt"
+}

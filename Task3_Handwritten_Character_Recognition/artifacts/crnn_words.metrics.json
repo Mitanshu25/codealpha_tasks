@@ -1,0 +1,116 @@
+{
+  "epochs": 12,
+  "best_val_cer": 0.0699,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 4.6269,
+      "val_word_acc": 0.0,
+      "val_cer": 0.9454,
+      "real_word_acc": 0.0,
+      "real_word_cer": 0.9179,
+      "seconds": 165.5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.2909,
+      "val_word_acc": 0.002,
+      "val_cer": 0.8351,
+      "real_word_acc": 0.0,
+      "real_word_cer": 0.8283,
+      "seconds": 104.7
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.6797,
+      "val_word_acc": 0.4427,
+      "val_cer": 0.1768,
+      "real_word_acc": 0.4167,
+      "real_word_cer": 0.1877,
+      "seconds": 101.8
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.355,
+      "val_word_acc": 0.57,
+      "val_cer": 0.1188,
+      "real_word_acc": 0.515,
+      "real_word_cer": 0.14,
+      "seconds": 94.5
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2306,
+      "val_word_acc": 0.604,
+      "val_cer": 0.1059,
+      "real_word_acc": 0.625,
+      "real_word_cer": 0.1052,
+      "seconds": 95.4
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.1622,
+      "val_word_acc": 0.624,
+      "val_cer": 0.0997,
+      "real_word_acc": 0.62,
+      "real_word_cer": 0.1032,
+      "seconds": 95.2
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.1183,
+      "val_word_acc": 0.6673,
+      "val_cer": 0.085,
+      "real_word_acc": 0.6733,
+      "real_word_cer": 0.088,
+      "seconds": 95.0
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.094,
+      "val_word_acc": 0.686,
+      "val_cer": 0.0805,
+      "real_word_acc": 0.6833,
+      "real_word_cer": 0.0868,
+      "seconds": 94.7
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.0704,
+      "val_word_acc": 0.7013,
+      "val_cer": 0.0763,
+      "real_word_acc": 0.73,
+      "real_word_cer": 0.0716,
+      "seconds": 94.7
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0533,
+      "val_word_acc": 0.7233,
+      "val_cer": 0.0699,
+      "real_word_acc": 0.7067,
+      "real_word_cer": 0.077,
+      "seconds": 94.1
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.0464,
+      "val_word_acc": 0.7127,
+      "val_cer": 0.0719,
+      "real_word_acc": 0.715,
+      "real_word_cer": 0.0747,
+      "seconds": 95.1
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.0463,
+      "val_word_acc": 0.7173,
+      "val_cer": 0.0711,
+      "real_word_acc": 0.7233,
+      "real_word_cer": 0.0739,
+      "seconds": 93.5
+    }
+  ],
+  "params": 4128219,
+  "checkpoint": "artifacts/crnn_words.pt"
+}

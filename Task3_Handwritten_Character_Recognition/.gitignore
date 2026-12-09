@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/
+debug.png
+my_digit.png
+my_letter.png

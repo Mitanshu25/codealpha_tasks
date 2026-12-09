@@ -1,0 +1,51 @@
+{
+  "dataset": "emnist-letters",
+  "epochs": 6,
+  "best_val_acc": 0.9502,
+  "params": 874938,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.1436,
+      "val_acc": 0.9088,
+      "lr": 0.001812,
+      "seconds": 69.6
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7184,
+      "val_acc": 0.9291,
+      "lr": 0.002983,
+      "seconds": 59.6
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6407,
+      "val_acc": 0.9425,
+      "lr": 0.002434,
+      "seconds": 58.6
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6032,
+      "val_acc": 0.9437,
+      "lr": 0.001387,
+      "seconds": 58.7
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5743,
+      "val_acc": 0.9496,
+      "lr": 0.0004,
+      "seconds": 57.6
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5538,
+      "val_acc": 0.9502,
+      "lr": 0.0,
+      "seconds": 59.3
+    }
+  ],
+  "checkpoint": "artifacts/cnn_emnist_letters.pt"
+}
