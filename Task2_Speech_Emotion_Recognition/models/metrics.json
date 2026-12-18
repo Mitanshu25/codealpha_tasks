@@ -1,0 +1,175 @@
+{
+  "model": "ensemble of 3 CNNs on MFCC + delta, each with a prosody branch",
+  "dataset": "RAVDESS speech (8 emotions, 1440 clips)",
+  "features": "40 MFCC + delta + delta-delta, 130 frames, plus 18 prosody values (pitch, jitter, shimmer, flux, flatness)",
+  "split": "speaker independent: test actors [21, 22, 23, 24], validation actors [19, 20]",
+  "n_train": 1080,
+  "n_val": 120,
+  "n_test": 240,
+  "epochs_run": 110,
+  "test_accuracy": 0.7,
+  "target_subset": [
+    "angry",
+    "happy",
+    "sad"
+  ],
+  "target_subset_accuracy": 0.6771,
+  "per_actor": {
+    "21": 0.7,
+    "22": 0.75,
+    "23": 0.583,
+    "24": 0.767
+  },
+  "class_counts": {
+    "neutral": 96,
+    "calm": 192,
+    "happy": 192,
+    "sad": 192,
+    "angry": 192,
+    "fearful": 192,
+    "disgust": 192,
+    "surprised": 192
+  },
+  "per_class": {
+    "neutral": {
+      "precision": 0.5,
+      "recall": 0.625,
+      "f1": 0.556,
+      "support": 16
+    },
+    "calm": {
+      "precision": 0.828,
+      "recall": 0.75,
+      "f1": 0.787,
+      "support": 32
+    },
+    "happy": {
+      "precision": 0.606,
+      "recall": 0.625,
+      "f1": 0.615,
+      "support": 32
+    },
+    "sad": {
+      "precision": 0.571,
+      "recall": 0.5,
+      "f1": 0.533,
+      "support": 32
+    },
+    "angry": {
+      "precision": 0.744,
+      "recall": 0.906,
+      "f1": 0.817,
+      "support": 32
+    },
+    "fearful": {
+      "precision": 0.889,
+      "recall": 0.5,
+      "f1": 0.64,
+      "support": 32
+    },
+    "disgust": {
+      "precision": 0.714,
+      "recall": 0.781,
+      "f1": 0.746,
+      "support": 32
+    },
+    "surprised": {
+      "precision": 0.737,
+      "recall": 0.875,
+      "f1": 0.8,
+      "support": 32
+    }
+  },
+  "confusion_matrix": [
+    [
+      10,
+      2,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      24,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      1,
+      20,
+      0,
+      0,
+      1,
+      0,
+      6
+    ],
+    [
+      2,
+      2,
+      1,
+      16,
+      0,
+      1,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      29,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      4,
+      8,
+      2,
+      16,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      6,
+      0,
+      25,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      28
+    ]
+  ],
+  "emotions": [
+    "neutral",
+    "calm",
+    "happy",
+    "sad",
+    "angry",
+    "fearful",
+    "disgust",
+    "surprised"
+  ]
+}

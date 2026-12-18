@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Speech Emotion Recognition{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="{{ url_for('index') }}">
+        <span class="dot"></span> Speech Emotion Recognition
+      </a>
+      <nav>
+        <a href="{{ url_for('index') }}" class="{{ 'on' if request.endpoint == 'index' }}">Detect</a>
+        <a href="{{ url_for('results') }}" class="{{ 'on' if request.endpoint == 'results' }}">Model results</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        <div class="flash">
+          {% for m in messages %}<p>{{ m }}</p>{% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+    {% block body %}{% endblock %}
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>CNN on MFCC features · trained on the RAVDESS speech set · 8 emotions</p>
+    </div>
+  </footer>
+</body>
+</html>

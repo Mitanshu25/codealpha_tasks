@@ -1,0 +1,7 @@
+tensorflow>=2.22.0
+librosa>=0.11.0
+scikit-learn>=1.8.0
+flask>=3.0.0
+numpy>=2.0.0
+matplotlib>=3.8.0
+soundfile>=0.12.0

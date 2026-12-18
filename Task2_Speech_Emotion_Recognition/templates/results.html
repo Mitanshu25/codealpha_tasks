@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block title %}Model results{% endblock %}
+{% block body %}
+<section class="hero">
+  <p class="eyebrow">Test set results</p>
+  <h1>How well does the model do?</h1>
+</section>
+
+{% if not metrics %}
+  <section class="card">
+    <h2>No model yet</h2>
+    <p>Train the model first:</p>
+    <pre>python train.py</pre>
+  </section>
+{% else %}
+<section class="stat-row">
+  <div class="stat">
+    <span class="stat-value">{{ (metrics.test_accuracy * 100) | round(1) }}%</span>
+    <span class="stat-label">test accuracy</span>
+  </div>
+  <div class="stat">
+    <span class="stat-value">{{ metrics.n_test }}</span>
+    <span class="stat-label">test clips</span>
+  </div>
+  <div class="stat">
+    <span class="stat-value">{{ metrics.n_train }}</span>
+    <span class="stat-label">training clips</span>
+  </div>
+  <div class="stat">
+    <span class="stat-value">{{ metrics.emotions | length }}</span>
+    <span class="stat-label">emotions</span>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Pipeline</h2>
+  <p class="muted">
+    {{ metrics.dataset }} · {{ metrics.model }} · {{ metrics.epochs_run }} epochs ·
+    {{ metrics.features }}
+  </p>
+</section>
+
+<div class="grid">
+  <section class="card">
+    <h2>Confusion matrix</h2>
+    <img class="spec" src="{{ url_for('static', filename='results/confusion_matrix.png') }}"
+         alt="Confusion matrix on the test set">
+    <p class="muted">Rows are the true emotion, columns are the model's answer.</p>
+  </section>
+
+  <section class="card">
+    <h2>Learning curves</h2>
+    <img class="spec" src="{{ url_for('static', filename='results/learning_curves.png') }}"
+         alt="Accuracy and loss per epoch">
+  </section>
+</div>
+
+<section class="card">
+  <h2>Per emotion</h2>
+  <table>
+    <thead>
+      <tr><th>Emotion</th><th>Precision</th><th>Recall</th><th>F1</th><th>Test clips</th></tr>
+    </thead>
+    <tbody>
+      {% for name, m in metrics.per_class.items() %}
+      <tr>
+        <td>{{ name }}</td>
+        <td>{{ m.precision }}</td>
+        <td>{{ m.recall }}</td>
+        <td>{{ m.f1 }}</td>
+        <td>{{ m.support }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endif %}
+{% endblock %}

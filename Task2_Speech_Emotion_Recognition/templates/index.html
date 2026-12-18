@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Detect emotion{% endblock %}
+{% block body %}
+<section class="hero">
+  <h1>Which emotion is in the voice?</h1>
+  <p class="lede">
+    Upload a short speech clip. The model reads the MFCC features of the sound
+    and shows the emotion it hears, with a score for every emotion.
+  </p>
+</section>
+
+<form class="card upload" action="{{ url_for('predict') }}" method="post"
+      enctype="multipart/form-data">
+  <label for="audio" class="drop">
+    <span class="drop-title">Choose an audio file</span>
+    <span class="drop-hint">wav, flac, ogg, mp3, m4a or aiff · up to 25 MB · 3 seconds are used</span>
+    <input id="audio" name="audio" type="file" accept="audio/*" required>
+  </label>
+  <button type="submit">Detect emotion</button>
+</form>
+
+<section class="card">
+  <h2>The 8 emotions</h2>
+  <div class="chips">
+    {% for e in emotions %}<span class="chip">{{ e }}</span>{% endfor %}
+  </div>
+  <p class="muted">
+    The model is trained on acted speech from RAVDESS. Real recordings can be
+    harder, and a quiet or noisy clip can give a low score.
+  </p>
+</section>
+{% endblock %}

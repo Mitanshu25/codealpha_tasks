@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Result: {{ top.emotion }}{% endblock %}
+{% block body %}
+<section class="hero">
+  <p class="eyebrow">{{ filename }} · {{ seconds }} s</p>
+  <h1>It sounds <span class="accent">{{ top.emotion }}</span></h1>
+  <p class="lede">Confidence {{ (top.prob * 100) | round(1) }}%</p>
+</section>
+
+<div class="grid">
+  <section class="card">
+    <h2>Your clip</h2>
+    <audio controls src="{{ url_for('uploads', name=audio_name) }}"></audio>
+    <img class="spec" src="{{ url_for('uploads', name=image_name) }}" alt="Mel spectrogram of the clip">
+  </section>
+
+  <section class="card">
+    <h2>All emotions</h2>
+    <ul class="bars">
+      {% for r in ranked %}
+      <li>
+        <span class="bar-label">{{ r.emotion }}</span>
+        <span class="bar-track">
+          <span class="bar-fill {{ 'hit' if loop.first }}" style="width: {{ (r.prob * 100) | round(1) }}%"></span>
+        </span>
+        <span class="bar-value">{{ (r.prob * 100) | round(1) }}%</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+</div>
+
+<p class="muted">The model trims the silence and looks at the 3 seconds of speech around the loudest part.</p>
+<a class="link" href="{{ url_for('index') }}">Try another clip</a>
+{% endblock %}
